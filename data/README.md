@@ -18,7 +18,7 @@
           "suffix": "System",            // the printer the source profile was made for ("System" = any printer)
           "type": "PLA",
           "diameter": "1.75",
-          "origin": "OrcaSlicer",         // source of this variant
+          "origin": "OrcaFilamentLibrary",// source of this variant (see table below)
           "values": { "nozzle_temperature": ["215"], "...": ["..."] }   // Bambu Studio option names
         }
       ]
@@ -33,12 +33,12 @@ The app turns each product into a slicer profile: it starts from the slicer make
 
 Each variant records its source in `origin`. When several sources describe the same filament, only the one with the highest priority is kept (OrcaSlicer, then PrusaSlicer, then Open Filament Database, then SpoolmanDB).
 
-| `origin` | Source | Version | License |
+| `origin` value | Source | Version | License |
 |---|---|---|---|
-| `OrcaSlicer` | https://github.com/SoftFever/OrcaSlicer — `resources/profiles` | commit 755af907 | GNU AGPL-3.0 |
-| `PrusaSlicer` | https://github.com/prusa3d/PrusaSlicer-settings — prusa-fff and non-prusa-fff | commit 0f0548d | GNU AGPL-3.0 |
 | `Open Filament Database` | https://github.com/OpenFilamentCollective/open-filament-database | commit d1ccf050 | MIT |
 | `SpoolmanDB` | https://github.com/Donkie/SpoolmanDB | commit 8e391c1 | MIT |
+| `PrusaSlicer:<vendor folder>` (e.g. `PrusaSlicer:PrusaResearch @COREONE`) | https://github.com/prusa3d/PrusaSlicer-settings — prusa-fff and non-prusa-fff | commit 0f0548d | GNU AGPL-3.0 |
+| any other value: the OrcaSlicer vendor folder (e.g. `OrcaFilamentLibrary`, `Creality`, `Qidi`) | https://github.com/SoftFever/OrcaSlicer — `resources/profiles/<folder>` | commit 755af907 | GNU AGPL-3.0 |
 
 Changes made: extraction of filament values, conversion of PrusaSlicer INI profiles and of datasheet values (temperature ranges, density…) to Bambu Studio option names, de-duplication between sources. These changes are released under the license of the corresponding source.
 
