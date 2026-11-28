@@ -67,7 +67,21 @@ If both are installed, pick the slicer in the list at the top of the window. Eac
 
 The built-in **Help** button explains everything in detail. To understand how profiles are generated, see [**How it works**](HOW_IT_WORKS.md).
 
-**After a slicer update or reinstall**, the slicer removes the FilamentCompagnon profiles: start the slicer once, quit it, then **start FilamentCompagnon again** and click **Restore them** (or tick your brands and click **Apply**). Details in [How it works](HOW_IT_WORKS.md#6-after-a-slicer-update-or-reinstall).
+**After a slicer update or reinstall**, start FilamentCompagnon again to restore the profiles (see [How it works](#how-it-works), step 6).
+
+## How it works
+
+In one sentence: the app starts from **the slicer's own generic profile** for the right filament type and the right printer, applies the **brand's values** on top, then checks that everything stays within **the slicer maker's own limits**.
+
+1. **The brand pack** — 3,147 filaments from 229 brands, built in advance from public sources (OrcaSlicer, PrusaSlicer, Open Filament Database, SpoolmanDB, and Bambu Studio for Bambu Lab filaments) and embedded in the app. Each filament comes from **one source only** (the highest-priority one), so no value ever overwrites another. Only the values set by the brand are kept: temperatures, flow, cooling, density…
+2. **Reading your setup** — the app finds your slicers, reads their official profiles (every filament, generic profile and printer of your version) and detects your printers.
+3. **Building each profile** — for each brand and printer, it takes the best variant of the brand's profile (tuned for your model if available), starts from the slicer's **generic profile of the same type** for that printer (e.g. "Generic PETG @BBL H3C"), and applies the brand's values on top. Each profile gets a **stable ID**, which is what makes AMS sync work.
+4. **Safety rules** — values are kept within what Bambu or Creality themselves use for the same filament type on the same printer (nozzle, plates, chamber, max volumetric speed, retraction…). Abrasives require a hardened nozzle; pressure advance is never imposed. Every correction is shown in orange in the preview.
+5. **Installing** — profiles are written to the slicer's system folder and registered so they appear under **System presets**, one submenu per brand. The app runs the same checks as the slicer's loader, makes a backup and keeps a manifest, so it can remove everything cleanly or restore it.
+6. **After a slicer update or reinstall** — the slicer removes the FilamentCompagnon profiles, but your selection is kept. Start the slicer once, quit it, then **start FilamentCompagnon again** and click **Restore them** (or tick your brands and click **Apply**). The shortcut `FilamentCompagnon.exe launch bambu` (or `launch creality`) does it automatically.
+7. **AMS sync** — set an AMS slot once from Bambu Studio's **Device** tab (not from the printer's screen): every *Synchronize filaments* then brings back the right profile instead of "Generic PLA".
+
+Full details: [**How it works**](HOW_IT_WORKS.md).
 
 ## Good to know
 
