@@ -65,7 +65,7 @@ If both are installed, pick the slicer in the list at the top of the window. Eac
 3. Tick your **printers** and the **brands** you want. Click a brand name to preview its filaments and the safety corrections.
 4. Click **Apply**, then open your slicer: the brands are in the filament list under *System presets*.
 
-The built-in **Help** button explains everything in detail.
+The built-in **Help** button explains everything in detail. Curious about what happens under the hood? See **[How it works](HOW_IT_WORKS.md)**.
 
 ## Good to know
 
