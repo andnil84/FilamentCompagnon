@@ -1,7 +1,7 @@
 # FilamentCompagnon
 
 **Real filament brands for Bambu Studio and Creality Print.**
-A free Windows app that adds 229 filament brands (about 3,100 filaments) to the *System presets* menu of your slicer, one submenu per brand, for the printers you choose. No more "Generic PLA" for every third-party spool.
+A free app for Windows (and macOS, experimental) that adds 229 filament brands (about 3,100 filaments) to the *System presets* menu of your slicer, one submenu per brand, for the printers you choose. No more "Generic PLA" for every third-party spool.
 
 > ⚠️ **Beta.** It works on the author's machines, but there may be bugs. Feedback, bug reports and brand requests are welcome in [Issues](../../issues).
 
@@ -18,6 +18,24 @@ All versions are in the [`download/`](download/) folder (and in [Releases](../..
 - **Windows 10 / 11, 64-bit.**
 - Requires the **.NET Desktop Runtime 8** (or newer). If it is missing, Windows offers to download it the first time you start the app.
 - **SmartScreen warning:** the exe is not code-signed yet, so Windows may show *"Windows protected your PC"*. Click **More info → Run anyway**. To avoid it entirely, right-click the downloaded zip → **Properties → Unblock** before unzipping.
+
+### 🍎 macOS (experimental)
+
+A first macOS version is available in [**Releases**](../../releases) (from v2.0.3), with the same features as Windows:
+
+| File | For |
+|---|---|
+| `FilamentCompagnon_vX.Y.Z_macOS_AppleSilicon.zip` | Mac with Apple chip (M1, M2, M3, M4…) |
+| `FilamentCompagnon_vX.Y.Z_macOS_Intel.zip` | Mac with Intel processor |
+
+- **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
+- Unzip, drag `FilamentCompagnon.app` into **Applications**.
+- The app is not signed by Apple yet, so run this once in Terminal:
+  ```
+  xattr -dr com.apple.quarantine /Applications/FilamentCompagnon.app
+  ```
+  (or double-click the app, then System Settings → Privacy & Security → **Open Anyway**).
+- ⚠️ **Experimental:** it has not been tested on many Macs yet. Please report any problem in [Issues](../../issues).
 
 ## Supported slicers
 
