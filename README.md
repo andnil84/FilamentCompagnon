@@ -11,7 +11,9 @@ A free Windows app that adds 228 filament brands (about 3,000 filaments) to the 
 
 ## Download
 
-Get the latest `FilamentCompagnon_vX.Y.Z.zip` from the [**Releases**](../../releases) page, unzip it, and run `FilamentCompagnon.exe`.
+**[⬇ Download FilamentCompagnon v2.0.1 (beta)](download/FilamentCompagnon_v2.0.1.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
+
+All versions are in the [`download/`](download/) folder (and in [Releases](../../releases) when available).
 
 - **Windows 10 / 11, 64-bit.**
 - Requires the **.NET Desktop Runtime 8** (or newer). If it is missing, Windows offers to download it the first time you start the app.
