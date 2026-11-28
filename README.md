@@ -54,6 +54,7 @@ The built-in **Help** button explains everything in detail.
 - Profiles are **starting points**, not lab-tested values. For technical filaments (PA, PC, CF…), calibrate (flow, pressure advance) and print a small test part first.
 - The profiles live only on your computer: they are not synced to the Bambu cloud.
 - FilamentCompagnon is **not affiliated** with Bambu Lab, Creality, OrcaSlicer, Prusa Research or any filament manufacturer.
+- **Made with AI assistance**: parts of the app (code, conversion and safety rules, documentation) were created with the help of an AI (Claude, by Anthropic), under the author's direction. AI-created content may contain errors, so always check the settings before printing.
 
 ## Filament data and credits
 

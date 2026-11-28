@@ -18,6 +18,10 @@ The filament data pack included in the application, and published in the [`data/
 - profiles derived from OrcaSlicer and PrusaSlicer-settings: **GNU AGPL-3.0** ([`data/LICENSE-AGPL-3.0.txt`](data/LICENSE-AGPL-3.0.txt));
 - data from the Open Filament Database and SpoolmanDB: **MIT** (notices in [`data/README.md`](data/README.md)).
 
+## Use of artificial intelligence
+
+Parts of FilamentCompagnon, including source code, the profile conversion and safety rules, and the documentation, were created with the help of an artificial intelligence (Claude, by Anthropic), under the direction of the author, who reviewed and tested the result. Content created with AI may contain errors that were not detected: always check every setting before printing.
+
 ## No warranty
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING DAMAGE TO PRINTERS, PRINTS OR SLICER CONFIGURATIONS, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
