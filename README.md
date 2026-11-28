@@ -11,7 +11,7 @@ A free app for Windows (and macOS, experimental) that adds 229 filament brands (
 
 ## Download
 
-**[⬇ Download FilamentCompagnon v2.0.2 (beta)](download/FilamentCompagnon_v2.0.2.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
+**[⬇ Download FilamentCompagnon v2.0.3 (beta) for Windows](download/FilamentCompagnon_v2.0.3.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
 
 All versions are in the [`download/`](download/) folder (and in [Releases](../../releases) when available).
 
