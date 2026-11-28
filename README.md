@@ -5,6 +5,8 @@ A free app for Windows (and macOS, experimental) that adds 229 filament brands (
 
 > ⚠️ **Beta.** It works on the author's machines, but there may be bugs. Feedback, bug reports and brand requests are welcome in [Issues](../../issues).
 
+> 🛑 **USE AT YOUR OWN RISK.** FilamentCompagnon modifies your slicer's configuration and generates filament profiles that have **not** been tested or validated by Bambu Lab, Creality or the filament manufacturers. Wrong settings can cause failed prints, clogs, damage to your printer or, in rare cases, fire. **You alone are responsible** for checking every setting before printing. The author accepts **no liability** for any damage or loss. See the full [Disclaimer](#disclaimer).
+
 *© 2026 by mdg*
 
 ---
@@ -103,6 +105,31 @@ The filament values come from public sources, in this order of priority (the fir
 | [Bambu Studio](https://github.com/bambulab/BambuStudio) profiles by Bambu Lab (Bambu Lab filaments only) | AGPL-3.0 | 51 |
 
 The complete data pack used by the app is published in [`data/`](data/) under these licenses — see [`data/README.md`](data/README.md).
+
+## Disclaimer
+
+**By downloading, installing or using FilamentCompagnon, you accept the following terms. If you do not accept them, do not use the software.**
+
+1. **Use at your own risk.** FilamentCompagnon is provided free of charge, "AS IS", **without warranty of any kind**, express or implied, including but not limited to warranties of accuracy, reliability, merchantability, fitness for a particular purpose and non-infringement. It is a **beta** version and may contain errors.
+
+2. **Untested profiles.** The filament profiles are generated automatically from third-party data and adjusted by software. They have **not** been tested or validated by the author, by Bambu Lab, by Creality or by the filament manufacturers. The safety rules are a best effort only and cannot detect every error or unsafe combination of settings. **AI-created content** (part of the code, rules and documentation) may contain undetected errors.
+
+3. **Your responsibility.** You alone are responsible for:
+   - checking every setting before use (nozzle and bed temperatures, chamber, speeds, flow, nozzle type, build plate);
+   - following the recommendations of the filament and printer manufacturers;
+   - calibrating each filament and printing a small test part before any important print;
+   - supervising your prints and never leaving a 3D printer unattended without appropriate safety precautions;
+   - keeping backups of your slicer configuration.
+
+4. **No liability.** To the maximum extent permitted by applicable law, **the author (mdg) and the publisher shall not be liable for any direct, indirect, incidental, special or consequential damage of any kind**, including but not limited to damage to printers, nozzles, hotends, build plates, equipment or property, fire, loss of material, prints, data, configuration, time or profit, arising from the use of, the inability to use, or the results of the software or of the profiles it generates, even if advised of the possibility of such damage. This applies whatever the legal basis of the claim.
+
+5. **Your configuration.** The software modifies configuration files of Bambu Studio and Creality Print. Backups are made, but a slicer update, a software error or any other event may cause loss or corruption of settings. The author is not responsible for such loss.
+
+6. **Not affiliated.** FilamentCompagnon is an independent project. It is not affiliated with, endorsed, approved or supported by Bambu Lab, Creality, the OrcaSlicer project, Prusa Research or any filament manufacturer. All brand names and trademarks belong to their respective owners.
+
+7. **Mandatory acceptance.** The application shows these terms at first start and cannot be used until you accept them.
+
+Nothing in these terms excludes or limits any liability that cannot be excluded or limited under the law applicable to you.
 
 ## License
 
