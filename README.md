@@ -1,7 +1,7 @@
 # FilamentCompagnon
 
 **Real filament brands for Bambu Studio and Creality Print.**
-A free Windows app that adds 228 filament brands (about 3,000 filaments) to the *System presets* menu of your slicer, one submenu per brand, for the printers you choose. No more "Generic PLA" for every third-party spool.
+A free Windows app that adds 229 filament brands (about 3,100 filaments) to the *System presets* menu of your slicer, one submenu per brand, for the printers you choose. No more "Generic PLA" for every third-party spool.
 
 > ⚠️ **Beta.** It works on the author's machines, but there may be bugs. Feedback, bug reports and brand requests are welcome in [Issues](../../issues).
 
@@ -11,7 +11,7 @@ A free Windows app that adds 228 filament brands (about 3,000 filaments) to the 
 
 ## Download
 
-**[⬇ Download FilamentCompagnon v2.0.1 (beta)](download/FilamentCompagnon_v2.0.1.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
+**[⬇ Download FilamentCompagnon v2.0.2 (beta)](download/FilamentCompagnon_v2.0.2.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
 
 All versions are in the [`download/`](download/) folder (and in [Releases](../../releases) when available).
 
@@ -30,7 +30,8 @@ If both are installed, pick the slicer in the list at the top of the window. Eac
 
 ## Features
 
-- **228 brands, ~3,000 filaments** — eSUN, Polymaker, SUNLU, Prusament, Elegoo, Overture, addnorth, 3DJAKE…
+- **229 brands, ~3,100 filaments** — eSUN, Polymaker, SUNLU, Prusament, Elegoo, Overture, addnorth, 3DJAKE…
+- **Bambu Lab filaments in Creality Print** — Bambu PLA Basic, PLA Matte, PETG HF, ABS… with Creality-safe values (Bambu Studio already has them).
 - **Native menu** — profiles appear in *System presets*, grouped by brand, next to the slicer's own brands.
 - **No duplicates** — filaments the slicer already provides (Bambu PLA, Creality Hyper PLA…) are skipped.
 - **AMS sync friendly** — set an AMS slot to one of these filaments **once, from Bambu Studio's *Device* tab**. After that, every *Synchronize filaments* brings it back instead of "Generic PLA".
@@ -64,6 +65,7 @@ The filament values come from public sources, in this order of priority (the fir
 | [PrusaSlicer-settings](https://github.com/prusa3d/PrusaSlicer-settings) by Prusa Research | AGPL-3.0 | 356 |
 | [Open Filament Database](https://github.com/OpenFilamentCollective/open-filament-database) by the Open Filament Collective | MIT | 1,672 |
 | [SpoolmanDB](https://github.com/Donkie/SpoolmanDB) by Donkie | MIT | 212 |
+| [Bambu Studio](https://github.com/bambulab/BambuStudio) profiles by Bambu Lab (Bambu Lab filaments only) | AGPL-3.0 | 51 |
 
 The complete data pack used by the app is published in [`data/`](data/) under these licenses — see [`data/README.md`](data/README.md).
 

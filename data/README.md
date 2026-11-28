@@ -1,14 +1,14 @@
 # FilamentCompagnon — filament data pack
 
-`filament-pack.json` is the complete filament data embedded in FilamentCompagnon (pack format 1, generated 2026-11-25): 3,096 filaments from 228 brands.
+`filament-pack.json` is the complete filament data embedded in FilamentCompagnon (pack format 1, generated 2026-11-28): 3,147 filaments from 229 brands.
 
 ## Format
 
 ```json
 {
   "format": 1,
-  "generated": "2026-11-25",
-  "source": "OrcaSlicer 755af907 + PrusaSlicer-settings 0f0548d + Open Filament Database d1ccf050 + SpoolmanDB 8e391c1",
+  "generated": "2026-11-28",
+  "source": "OrcaSlicer 755af907 + PrusaSlicer-settings 0f0548d + Open Filament Database d1ccf050 + SpoolmanDB 8e391c1 + Bambu Studio 23a3375 (BBL profiles 02.09.00.89)",
   "products": [
     {
       "vendor": "eSUN",
@@ -38,13 +38,14 @@ Each variant records its source in `origin`. When several sources describe the s
 | `Open Filament Database` | https://github.com/OpenFilamentCollective/open-filament-database | commit d1ccf050 | MIT |
 | `SpoolmanDB` | https://github.com/Donkie/SpoolmanDB | commit 8e391c1 | MIT |
 | `PrusaSlicer:<vendor folder>` (e.g. `PrusaSlicer:PrusaResearch @COREONE`) | https://github.com/prusa3d/PrusaSlicer-settings — prusa-fff and non-prusa-fff | commit 0f0548d | GNU AGPL-3.0 |
+| `BambuStudio` (Bambu Lab filaments only) | https://github.com/bambulab/BambuStudio — `resources/profiles/BBL/filament` | commit 23a3375 (profiles 02.09.00.89) | GNU AGPL-3.0 |
 | any other value: the OrcaSlicer vendor folder (e.g. `OrcaFilamentLibrary`, `Creality`, `Qidi`) | https://github.com/SoftFever/OrcaSlicer — `resources/profiles/<folder>` | commit 755af907 | GNU AGPL-3.0 |
 
 Changes made: extraction of filament values, conversion of PrusaSlicer INI profiles and of datasheet values (temperature ranges, density…) to Bambu Studio option names, de-duplication between sources. These changes are released under the license of the corresponding source.
 
-### GNU AGPL-3.0 (OrcaSlicer, PrusaSlicer-settings)
+### GNU AGPL-3.0 (OrcaSlicer, PrusaSlicer-settings, Bambu Studio)
 
-The parts of this pack derived from OrcaSlicer and PrusaSlicer-settings are licensed under the GNU Affero General Public License v3.0; full text in [`LICENSE-AGPL-3.0.txt`](LICENSE-AGPL-3.0.txt). This file is their complete source form.
+The parts of this pack derived from OrcaSlicer, PrusaSlicer-settings and Bambu Studio are licensed under the GNU Affero General Public License v3.0; full text in [`LICENSE-AGPL-3.0.txt`](LICENSE-AGPL-3.0.txt). This file is their complete source form.
 
 ### MIT — Open Filament Database
 
