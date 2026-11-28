@@ -65,7 +65,9 @@ If both are installed, pick the slicer in the list at the top of the window. Eac
 3. Tick your **printers** and the **brands** you want. Click a brand name to preview its filaments and the safety corrections.
 4. Click **Apply**, then open your slicer: the brands are in the filament list under *System presets*.
 
-The built-in **Help** button explains everything in detail. Curious about what happens under the hood? See **[How it works](HOW_IT_WORKS.md)**.
+The built-in **Help** button explains everything in detail. To understand how profiles are generated, see [**How it works**](HOW_IT_WORKS.md).
+
+**After a slicer update or reinstall**, the slicer removes the FilamentCompagnon profiles: start the slicer once, quit it, then **start FilamentCompagnon again** and click **Restore them** (or tick your brands and click **Apply**). Details in [How it works](HOW_IT_WORKS.md#6-after-a-slicer-update-or-reinstall). Curious about what happens under the hood? See **[How it works](HOW_IT_WORKS.md)**.
 
 ## Good to know
 
