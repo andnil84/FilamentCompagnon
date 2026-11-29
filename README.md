@@ -1,5 +1,7 @@
 # FilamentCompagnon
 
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20the%20project-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/o0mdg0o)
+
 **Real filament brands for Bambu Studio and Creality Print.**
 A free app for Windows (and macOS, experimental) that adds 229 filament brands (about 3,100 filaments) to the *System presets* menu of your slicer, one submenu per brand, for the printers you choose. No more "Generic PLA" for every third-party spool.
 
@@ -105,6 +107,12 @@ The filament values come from public sources, in this order of priority (the fir
 | [Bambu Studio](https://github.com/bambulab/BambuStudio) profiles by Bambu Lab (Bambu Lab filaments only) | AGPL-3.0 | 51 |
 
 The complete data pack used by the app is published in [`data/`](data/) under these licenses — see [`data/README.md`](data/README.md).
+
+## ☕ Support the project
+
+FilamentCompagnon is free and will stay free. If you find it useful, you can support it on [Ko-fi](https://ko-fi.com/o0mdg0o).
+
+**A donation is a voluntary thank-you.** It is not a payment for a product or a service: it doesn't entitle you to support, assistance, new features or priority, and it doesn't change the [Disclaimer](#disclaimer). The app is provided as is, at your own risk. Donations are non-refundable.
 
 ## Disclaimer
 
