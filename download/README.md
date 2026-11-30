@@ -4,7 +4,7 @@
 |---|---|---|
 | [FilamentCompagnon_v2.1.1.zip](FilamentCompagnon_v2.1.1.zip?raw=1) | 2.1.1 (beta), Windows | `12d3885d9f62fab1248575209d7fe8f01e80d8ae7fed9c444315a320ea9d5c3e` |
 
-Unzip and run `FilamentCompagnon.exe` (Windows 10/11 64-bit, .NET Desktop Runtime 8). The macOS and Linux versions (experimental) are in this folder too. See the main [README](../README.md).
+Unzip and run `FilamentCompagnon.exe` (Windows 10/11 64-bit, .NET Desktop Runtime 8). The macOS and Linux versions (experimental) are in [Releases](../../../releases). See the main [README](../README.md).
 
 ## Changes
 

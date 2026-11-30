@@ -15,7 +15,7 @@ FilamentCompagnon is **freeware**:
 
 The filament data pack included in the application, and published in the [`data/`](data/) folder of this repository, is **not** covered by the terms above. It keeps the licenses of its sources:
 
-- profiles derived from OrcaSlicer and PrusaSlicer-settings: **GNU AGPL-3.0** ([`data/LICENSE-AGPL-3.0.txt`](data/LICENSE-AGPL-3.0.txt));
+- profiles derived from OrcaSlicer, PrusaSlicer-settings and Bambu Studio: **GNU AGPL-3.0** ([`data/LICENSE-AGPL-3.0.txt`](data/LICENSE-AGPL-3.0.txt));
 - data from the Open Filament Database and SpoolmanDB: **MIT** (notices in [`data/README.md`](data/README.md)).
 
 ## Use of artificial intelligence
@@ -28,4 +28,4 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Filament profiles are starting points, not tested values. Always check temperatures and calibrate before printing.
 
-FilamentCompagnon is not affiliated with, endorsed or supported by Bambu Lab, Creality, the OrcaSlicer project, Prusa Research, or any filament manufacturer. All brand names belong to their owners.
+FilamentCompagnon is not affiliated with, endorsed or supported by Bambu Lab, Creality, Flashforge, the OrcaSlicer project, Prusa Research, or any filament manufacturer. All brand names belong to their owners.

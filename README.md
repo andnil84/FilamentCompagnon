@@ -15,11 +15,11 @@ A free app for Windows (and macOS and Linux, experimental) that adds 229 filamen
 
 ## Download
 
-**Latest version: 2.1.1 (beta)** — review fixes: Flash Studio library inheritance, per-nozzle profiles, MSIX, HF nozzles, Linux launch
+**Latest version: 2.1.1 (beta)** — [release notes](../../releases/tag/v2.1.1)
 
 **[⬇ Download FilamentCompagnon v2.1.1 (beta) for Windows](download/FilamentCompagnon_v2.1.1.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
 
-All versions (Windows, macOS, Linux) are in the [`download/`](download/) folder.
+All versions are in [Releases](../../releases). The Windows version is also in the [`download/`](download/) folder.
 
 - **Windows 10 / 11, 64-bit.**
 - Requires the **.NET Desktop Runtime 8** (or newer). If it is missing, Windows offers to download it the first time you start the app.
@@ -27,12 +27,12 @@ All versions (Windows, macOS, Linux) are in the [`download/`](download/) folder.
 
 ### 🍎 macOS (experimental)
 
-The macOS version has the same features as Windows. Download it from the [`download/`](download/) folder:
+The macOS version has the same features as Windows. Download it from the [latest release](../../releases/tag/v2.1.1):
 
 | File | For |
 |---|---|
-| [`FilamentCompagnon_v2.1.1_macOS_AppleSilicon.zip`](download/FilamentCompagnon_v2.1.1_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`FilamentCompagnon_v2.1.1_macOS_Intel.zip`](download/FilamentCompagnon_v2.1.1_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`FilamentCompagnon_v2.1.1_macOS_AppleSilicon.zip`](https://github.com/o0mdg0o/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_macOS_AppleSilicon.zip) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`FilamentCompagnon_v2.1.1_macOS_Intel.zip`](https://github.com/o0mdg0o/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_macOS_Intel.zip) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `FilamentCompagnon.app` into **Applications**.
@@ -45,11 +45,11 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 ### 🐧 Linux (experimental)
 
-The Linux version has the same features as macOS. Download it from the [`download/`](download/) folder:
+The Linux version has the same features as macOS. Download it from the [latest release](../../releases/tag/v2.1.1):
 
 | File | For |
 |---|---|
-| [`FilamentCompagnon_v2.1.1_Linux_x64.tar.gz`](download/FilamentCompagnon_v2.1.1_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`FilamentCompagnon_v2.1.1_Linux_x64.tar.gz`](https://github.com/o0mdg0o/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_Linux_x64.tar.gz) | Linux 64-bit (x86_64) desktop |
 
 - Works with Bambu Studio, Creality Print and Flash Studio installed as **AppImage, Flatpak or package**. Nothing else to install: .NET is included.
 - Unpack the archive, then:
@@ -122,7 +122,7 @@ The filament values come from public sources, in this order of priority (the fir
 
 | Source | License | Filaments used |
 |---|---|---|
-| [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer) filament profiles | AGPL-3.0 | 857 |
+| [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer) filament profiles | AGPL-3.0 | 856 |
 | [PrusaSlicer-settings](https://github.com/prusa3d/PrusaSlicer-settings) by Prusa Research | AGPL-3.0 | 356 |
 | [Open Filament Database](https://github.com/OpenFilamentCollective/open-filament-database) by the Open Filament Collective | MIT | 1,672 |
 | [SpoolmanDB](https://github.com/Donkie/SpoolmanDB) by Donkie | MIT | 212 |
