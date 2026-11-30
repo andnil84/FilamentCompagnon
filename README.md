@@ -11,6 +11,14 @@ A free app for Windows (and macOS and Linux, experimental) that adds 229 filamen
 
 *© 2026 by mdg*
 
+## Screenshots
+
+![FilamentCompagnon main window: printers, brands and preview](docs/screenshots/main.png)
+
+| Preview with the safety corrections (in orange) | After **Apply** |
+|---|---|
+| ![Preview of the eSUN profiles with the safety corrections](docs/screenshots/preview.png) | ![Install summary: profiles installed and corrected](docs/screenshots/apply.png) |
+
 ---
 
 ## Download
