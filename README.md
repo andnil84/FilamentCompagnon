@@ -13,11 +13,11 @@ A free app for Windows (and macOS and Linux, experimental) that adds 229 filamen
 
 ## Screenshots
 
-![FilamentCompagnon main window: printers, brands and preview](docs/screenshots/main.png)
+![FilamentCompagnon main window: printers, brands and the preview with the safety corrections in orange](docs/screenshots/main.png)
 
-| Preview with the safety corrections (in orange) | After **Apply** |
+| After **Apply** | **Safety check** |
 |---|---|
-| ![Preview of the eSUN profiles with the safety corrections](docs/screenshots/preview.png) | ![Install summary: profiles installed and corrected](docs/screenshots/apply.png) |
+| ![Install summary: profiles installed and corrected by the safety rules](docs/screenshots/apply.png) | ![Safety check: every profile stays within the limits Bambu uses](docs/screenshots/safety.png) |
 
 ---
 
