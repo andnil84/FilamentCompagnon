@@ -13,11 +13,11 @@ A free app for Windows (and macOS and Linux, experimental) that adds 229 filamen
 
 ## Screenshots
 
-![FilamentCompagnon main window: printers, brands and the preview with the safety corrections in orange](docs/screenshots/main.png)
+![FilamentCompagnon main window: printers, brands and the preview with the safety corrections in orange](https://cdn.jsdelivr.net/gh/o0mdg0o/FilamentCompagnon@main/docs/screenshots/main.png)
 
 | After **Apply** | **Safety check** |
 |---|---|
-| ![Install summary: profiles installed and corrected by the safety rules](docs/screenshots/apply.png) | ![Safety check: every profile stays within the limits Bambu uses](docs/screenshots/safety.png) |
+| ![Install summary: profiles installed and corrected by the safety rules](https://cdn.jsdelivr.net/gh/o0mdg0o/FilamentCompagnon@main/docs/screenshots/apply.png) | ![Safety check: every profile stays within the limits Bambu uses](https://cdn.jsdelivr.net/gh/o0mdg0o/FilamentCompagnon@main/docs/screenshots/safety.png) |
 
 ---
 
