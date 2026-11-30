@@ -31,8 +31,8 @@ The macOS version has the same features as Windows. Download it from the [latest
 
 | File | For |
 |---|---|
-| [`FilamentCompagnon_v2.1.1_macOS_AppleSilicon.zip`](https://github.com/o0mdgo/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_macOS_AppleSilicon.zip) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`FilamentCompagnon_v2.1.1_macOS_Intel.zip`](https://github.com/o0mdgo/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_macOS_Intel.zip) | Mac with Intel processor |
+| [`FilamentCompagnon_v2.1.1_macOS_AppleSilicon.zip`](https://github.com/o0mdg0o/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_macOS_AppleSilicon.zip) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`FilamentCompagnon_v2.1.1_macOS_Intel.zip`](https://github.com/o0mdg0o/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_macOS_Intel.zip) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `FilamentCompagnon.app` into **Applications**.
@@ -49,7 +49,7 @@ The Linux version has the same features as macOS. Download it from the [latest r
 
 | File | For |
 |---|---|
-| [`FilamentCompagnon_v2.1.1_Linux_x64.tar.gz`](https://github.com/o0mdgo/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_Linux_x64.tar.gz) | Linux 64-bit (x86_64) desktop |
+| [`FilamentCompagnon_v2.1.1_Linux_x64.tar.gz`](https://github.com/o0mdg0o/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_Linux_x64.tar.gz) | Linux 64-bit (x86_64) desktop |
 
 - Works with Bambu Studio, Creality Print and Flash Studio installed as **AppImage, Flatpak or package**. Nothing else to install: .NET is included.
 - Unpack the archive, then:
